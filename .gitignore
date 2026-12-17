@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.DS_Store
+.idea/
+.vscode/
+
+# Datasets are not redistributed -- see README
+data/*.csv
+data/*.zip
+
+# Generated outputs (remove these lines if you want to version your results)
+results/*.csv
+results/*.json
+figures/*.png
+figures/*.pdf
